@@ -5,11 +5,28 @@ Welcome to the Advanced_item_renamer wiki!
 
 `/rename &<minecraft-color><name>`
 
+`/lore add <Lore>`
+
+`/lore set <Line> <Lore>`
+
+`/lore clear`
+
+`/lore remove <Line>`
+
+`/lore remove`
+
+
+
+
+
 
 # Permissions
 
+`ar.*`
+
 `ar.rename`
 
+`ar.lore`
 
 # Examples: 
 
