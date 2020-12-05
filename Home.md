@@ -7,13 +7,6 @@ Welcome to the Advanced_item_renamer wiki!
 
 
 
-# Permissions
-
-`ar.*`
-
-`ar.rename`
-
-`ar.lore`
 
 # Examples: 
 
